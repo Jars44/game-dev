@@ -1,8 +1,8 @@
 [gd_scene load_steps=59 format=4 uid="uid://c4b5bwj4yqcfm"]
 
-[ext_resource type="Script" path="res://script/player.gd" id="1_hftcw"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="1_hftcw"]
 [ext_resource type="Texture2D" uid="uid://bd8452jq6dhbp" path="res://assets/character/player/idle/1.png" id="1_thhq5"]
-[ext_resource type="Script" path="res://script/tile_map_layer.gd" id="2_1p3k3"]
+[ext_resource type="Script" path="res://scripts/tile_map_layer.gd" id="2_1p3k3"]
 [ext_resource type="Texture2D" uid="uid://daablfm64qdv6" path="res://assets/character/player/idle/2.png" id="2_kpvyg"]
 [ext_resource type="Texture2D" uid="uid://chmd2c6sc3qwt" path="res://assets/character/player/idle/3.png" id="3_36rtp"]
 [ext_resource type="Texture2D" uid="uid://dt5cxedgnyhq4" path="res://assets/character/player/idle/4.png" id="4_3n6kq"]
@@ -47,11 +47,11 @@
 [ext_resource type="Texture2D" uid="uid://dmv1rdhi3t2lw" path="res://assets/character/player/run/12.png" id="40_6q2fj"]
 [ext_resource type="Texture2D" uid="uid://dh6gdut4orfpt" path="res://assets/character/player/run/13.png" id="41_avxev"]
 [ext_resource type="Texture2D" uid="uid://cq8myi8wu4sad" path="res://assets/character/player/run/14.png" id="42_r4dlm"]
-[ext_resource type="Script" path="res://script/kill_zone.gd" id="47_rfey6"]
-[ext_resource type="PackedScene" uid="uid://b77wvhwxhcgth" path="res://scene/key_ui.tscn" id="48_xe4l7"]
-[ext_resource type="PackedScene" uid="uid://beq2m4qrbqqpj" path="res://scene/coin.tscn" id="49_dqqab"]
-[ext_resource type="PackedScene" uid="uid://2mjnfvwgu6bg" path="res://scene/coin_ui.tscn" id="50_41lts"]
-[ext_resource type="PackedScene" uid="uid://dyx4g7in1vs7h" path="res://scene/key.tscn" id="51_dst4h"]
+[ext_resource type="Script" path="res://scripts/kill_zone.gd" id="47_rfey6"]
+[ext_resource type="PackedScene" uid="uid://b77wvhwxhcgth" path="res://scenes/key_ui.tscn" id="48_xe4l7"]
+[ext_resource type="PackedScene" uid="uid://beq2m4qrbqqpj" path="res://scenes/coin.tscn" id="49_dqqab"]
+[ext_resource type="PackedScene" uid="uid://2mjnfvwgu6bg" path="res://scenes/coin_ui.tscn" id="50_41lts"]
+[ext_resource type="PackedScene" uid="uid://dyx4g7in1vs7h" path="res://scenes/key.tscn" id="51_dst4h"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2i6m7"]
 texture = ExtResource("28_uxxll")

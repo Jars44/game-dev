@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://2mjnfvwgu6bg"]
 
-[ext_resource type="Script" path="res://script/coin_ui.gd" id="1_h2vtd"]
+[ext_resource type="Script" path="res://scripts/coin_ui.gd" id="1_h2vtd"]
 
 [node name="coin_ui" type="Control"]
 texture_filter = 1

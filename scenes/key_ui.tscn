@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://b77wvhwxhcgth"]
 
-[ext_resource type="Script" path="res://script/key_ui.gd" id="1_b7xt4"]
+[ext_resource type="Script" path="res://scripts/key_ui.gd" id="1_b7xt4"]
 
 [node name="key_ui" type="Control"]
 texture_filter = 1
